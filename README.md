@@ -1,6 +1,6 @@
 # Zetrix
 
-A falling-blocks game for the terminal, written in Zig in a single file with no dependencies.
+A Tetris like game for the terminal, written in Zig in a single file with no dependencies.
 
 ## Build
 
